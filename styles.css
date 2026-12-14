@@ -807,8 +807,26 @@ h1 {
   color: var(--paper);
 }
 
-.outcomes-section h2 {
+.outcomes-section h2,
+.outcomes-oaas {
   color: var(--white);
+}
+
+.outcomes-oaas {
+  max-width: 720px;
+  margin: 0 0 -6px;
+  font-family: inherit;
+  font-size: 2.65rem;
+  font-weight: 780;
+  letter-spacing: inherit;
+  line-height: 1.1;
+}
+
+.outcomes-oaas abbr {
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+  cursor: default;
 }
 
 .outcomes-intro {
@@ -1153,7 +1171,8 @@ h1 {
   }
 
   .section-heading h2,
-  .contact-inner h2 {
+  .contact-inner h2,
+  .outcomes-oaas {
     font-size: 2rem;
   }
 
