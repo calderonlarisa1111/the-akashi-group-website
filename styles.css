@@ -798,16 +798,191 @@ h1 {
   gap: 12px;
 }
 
+.outcomes-section {
+  padding-bottom: 36px;
+  background:
+    linear-gradient(135deg, rgba(201, 151, 69, 0.14), transparent 38%),
+    linear-gradient(225deg, rgba(57, 207, 226, 0.08), transparent 42%),
+    #0a0f16;
+  color: var(--paper);
+}
+
+.outcomes-section h2 {
+  color: var(--white);
+}
+
+.outcomes-intro {
+  max-width: 760px;
+  margin: 0;
+  color: rgba(244, 241, 234, 0.78);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.offer-list {
+  display: grid;
+  gap: 16px;
+}
+
+.offer-card {
+  padding: 28px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)),
+    var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.22);
+}
+
+.offer-kicker {
+  margin-bottom: 12px;
+  color: var(--gold-soft);
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.offer-card h3 {
+  margin-bottom: 14px;
+  color: var(--white);
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+.offer-status {
+  margin: 0 0 22px;
+  padding: 12px 14px;
+  border-left: 3px solid var(--gold);
+  background: rgba(201, 151, 69, 0.12);
+  color: var(--paper);
+  font-size: 0.98rem;
+  font-weight: 650;
+  line-height: 1.55;
+}
+
+.offer-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 36px;
+  margin: 0 0 22px;
+}
+
+.offer-fields div {
+  margin: 0;
+}
+
+.offer-fields dt {
+  margin-bottom: 8px;
+  color: var(--gold-soft);
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.offer-fields dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.offer-fields div:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.offer-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.offer-meta {
+  flex: 1 1 280px;
+}
+
+.offer-price {
+  margin-bottom: 6px;
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 760;
+  line-height: 1.4;
+}
+
+.offer-card-disclaimer {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.outcomes-close {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin-top: 28px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+}
+
+.outcomes-close p {
+  flex: 1 1 420px;
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--paper);
+  font-size: 1.16rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.outcomes-disclaimer-band {
+  padding: 0 44px 52px;
+  background: #0a0f16;
+}
+
+.outcomes-disclaimer-band p {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(244, 241, 234, 0.62);
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
 .site-footer {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
   padding: 28px 44px;
   background: #070b12;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   color: rgba(244, 241, 234, 0.66);
   font-size: 0.86rem;
+}
+
+.footer-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-disclaimer {
+  margin: 0;
+  color: rgba(244, 241, 234, 0.62);
+  font-size: 0.82rem;
+  line-height: 1.65;
 }
 
 .footer-contact {
@@ -874,6 +1049,11 @@ h1 {
 
   .architecture-copy h2 {
     font-size: 2.35rem;
+  }
+
+  .outcomes-disclaimer-band {
+    padding-right: 24px;
+    padding-left: 24px;
   }
 }
 
@@ -968,6 +1148,10 @@ h1 {
     padding: 72px 18px;
   }
 
+  .outcomes-section {
+    padding-bottom: 28px;
+  }
+
   .section-heading h2,
   .contact-inner h2 {
     font-size: 2rem;
@@ -984,9 +1168,23 @@ h1 {
 
   .service-card,
   .app-card,
-  .focus-card {
+  .focus-card,
+  .offer-card {
     min-height: auto;
     padding: 22px;
+  }
+
+  .offer-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .outcomes-close {
+    align-items: stretch;
+  }
+
+  .outcomes-disclaimer-band {
+    padding: 0 18px 36px;
   }
 
   .app-topline {
@@ -1006,9 +1204,12 @@ h1 {
   }
 
   .site-footer {
+    padding: 24px 18px;
+  }
+
+  .footer-bar {
     flex-direction: column;
     align-items: flex-start;
-    padding: 24px 18px;
   }
 
   .footer-contact {

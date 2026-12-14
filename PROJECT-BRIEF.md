@@ -2,7 +2,7 @@
 
 ## Current Status
 
-The Akashi Group website is a publish-ready static one-page marketing site for `https://www.theakashigroup.com/`.
+The Akashi Group website is a publish-ready static one-page marketing site for `https://theakashigroup.com/`.
 
 There is no build step. Upload the repository root as the public site, or deploy through GitHub Pages, Cloudflare Pages, Netlify, or Vercel.
 
@@ -45,14 +45,14 @@ Key phrase:
 
 ## Contact
 
-- Email: `info@akashigroup.com`
+- Email: `info@theakashigroup.com`
 - Phone: `(571) 456-0838`
 
 ## Publishing Notes
 
 Domain:
 
-- `https://www.theakashigroup.com/`
+- `https://theakashigroup.com/`
 
 The site root includes:
 
