@@ -301,33 +301,6 @@ h1 {
   border: 1px solid rgba(244, 241, 234, 0.24);
 }
 
-.hero-strip {
-  position: absolute;
-  right: 44px;
-  bottom: 24px;
-  left: 44px;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1px;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.13);
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(18px);
-}
-
-.hero-strip span {
-  min-height: 54px;
-  padding: 18px 16px;
-  background: rgba(7, 11, 18, 0.48);
-  color: rgba(244, 241, 234, 0.8);
-  font-size: 0.78rem;
-  font-weight: 750;
-  letter-spacing: 0.06em;
-  text-align: center;
-  text-transform: uppercase;
-}
-
 .section {
   position: relative;
   padding: 96px 44px;
@@ -347,11 +320,6 @@ h1 {
   background:
     linear-gradient(135deg, rgba(57, 207, 226, 0.09), transparent 42%),
     var(--charcoal);
-}
-
-.section-ink {
-  background:
-    linear-gradient(180deg, #080d14, #10151c 55%, #090d13);
 }
 
 .architecture-section {
@@ -548,99 +516,6 @@ h1 {
   line-height: 1.35;
 }
 
-.split-heading {
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 420px);
-  align-items: end;
-  gap: 20px 48px;
-}
-
-.section-note {
-  margin-bottom: 4px;
-  color: rgba(244, 241, 234, 0.78);
-  font-size: 1rem;
-  line-height: 1.7;
-}
-
-.app-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 1fr 1fr;
-  gap: 16px;
-}
-
-.app-card {
-  display: flex;
-  min-height: 350px;
-  flex-direction: column;
-  padding: 28px;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)),
-    var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.22);
-}
-
-.featured-app {
-  background:
-    linear-gradient(135deg, rgba(201, 151, 69, 0.22), rgba(57, 207, 226, 0.08) 52%, rgba(255, 255, 255, 0.045)),
-    var(--panel);
-}
-
-.app-topline {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 72px;
-}
-
-.status {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-  padding: 7px 10px;
-  border: 1px solid rgba(224, 189, 119, 0.42);
-  border-radius: 999px;
-  color: var(--gold-soft);
-  font-size: 0.73rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.app-number {
-  color: rgba(244, 241, 234, 0.42);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.9rem;
-}
-
-.app-card h3 {
-  margin-bottom: 12px;
-  color: var(--white);
-  font-size: 1.45rem;
-  line-height: 1.2;
-}
-
-.app-card p {
-  margin-bottom: 24px;
-  color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.68;
-}
-
-.app-card a {
-  margin-top: auto;
-  color: var(--cyan);
-  font-size: 0.9rem;
-  font-weight: 760;
-}
-
-.app-card a:hover,
-.app-card a:focus-visible {
-  color: var(--paper);
-  outline: none;
-}
-
 .focus-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -799,7 +674,6 @@ h1 {
 }
 
 .outcomes-section {
-  padding-bottom: 36px;
   background:
     linear-gradient(135deg, rgba(201, 151, 69, 0.14), transparent 38%),
     linear-gradient(225deg, rgba(57, 207, 226, 0.08), transparent 42%),
@@ -951,21 +825,6 @@ h1 {
   line-height: 1.5;
 }
 
-.outcomes-disclaimer-band {
-  padding: 0 44px 52px;
-  background: #0a0f16;
-}
-
-.outcomes-disclaimer-band p {
-  width: min(1180px, 100%);
-  margin: 0 auto;
-  padding-top: 22px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  color: rgba(244, 241, 234, 0.62);
-  font-size: 0.82rem;
-  line-height: 1.65;
-}
-
 .site-footer {
   display: flex;
   flex-direction: column;
@@ -1032,22 +891,10 @@ h1 {
     font-size: 4rem;
   }
 
-  .hero-strip {
-    right: 24px;
-    left: 24px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .service-grid,
-  .app-grid,
-  .split-heading,
   .focus-list,
   .architecture-layout {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .featured-app {
-    grid-column: 1 / -1;
   }
 
   .statement p {
@@ -1056,11 +903,6 @@ h1 {
 
   .architecture-copy h2 {
     font-size: 2.35rem;
-  }
-
-  .outcomes-disclaimer-band {
-    padding-right: 24px;
-    padding-left: 24px;
   }
 }
 
@@ -1109,7 +951,7 @@ h1 {
 
   .hero {
     min-height: 92svh;
-    padding: 118px 18px 164px;
+    padding: 118px 18px 72px;
   }
 
   .hero-image {
@@ -1138,25 +980,8 @@ h1 {
     width: 100%;
   }
 
-  .hero-strip {
-    right: 18px;
-    bottom: 18px;
-    left: 18px;
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .hero-strip span {
-    min-height: 48px;
-    padding: 15px 8px;
-    font-size: 0.68rem;
-  }
-
   .section {
     padding: 72px 18px;
-  }
-
-  .outcomes-section {
-    padding-bottom: 28px;
   }
 
   .section-heading h2,
@@ -1165,8 +990,6 @@ h1 {
   }
 
   .service-grid,
-  .app-grid,
-  .split-heading,
   .focus-list,
   .architecture-layout,
   .architecture-points {
@@ -1174,7 +997,6 @@ h1 {
   }
 
   .service-card,
-  .app-card,
   .focus-card,
   .offer-card {
     min-height: auto;
@@ -1188,14 +1010,6 @@ h1 {
 
   .outcomes-close {
     align-items: stretch;
-  }
-
-  .outcomes-disclaimer-band {
-    padding: 0 18px 36px;
-  }
-
-  .app-topline {
-    margin-bottom: 52px;
   }
 
   .statement p {
